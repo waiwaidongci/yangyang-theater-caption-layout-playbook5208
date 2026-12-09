@@ -1,0 +1,43 @@
+@base = http://127.0.0.1:19819
+
+### 闭场汇总：用标准交接清单一次生成（fixtures/closing.json，48/12/36）
+# Expected HTTP 200: result.total=48, completed=31, pending=17, dispatched=2
+POST {{base}}/v1/actions/build-closing-summary
+Content-Type: application/json
+
+< ../fixtures/closing.json
+
+### 按闭场号取当前汇总（只读入口）
+GET {{base}}/v1/closings/BC-20261209-EVE/summary
+
+### 取历史版本（重跑/失败保留旧版场景）
+GET {{base}}/v1/closings/BC-20261209-EVE/summary?version=1
+
+### 夜班清单：回执过期/权限恢复的改判单（不含失权原文）
+GET {{base}}/v1/closings/BC-20261209-EVE/night-shift
+
+### 派工记录可查
+GET {{base}}/v1/closings/BC-20261209-EVE/dispatches
+
+### 为夜班改判单 FS-03 派工
+POST {{base}}/v1/actions/dispatch-closing-ticket
+Content-Type: application/json
+
+{
+  "closing_id": "BC-20261209-EVE",
+  "ticket_id": "FS-03",
+  "crew": "夜班三组",
+  "dispatch_id": "DP-CANON-03"
+}
+
+### 权限恢复：FS-09..FS-11 进入夜班清单并重新发布汇总
+POST {{base}}/v1/actions/restore-closing-permission
+Content-Type: application/json
+
+{
+  "closing_id": "BC-20261209-EVE",
+  "ticket_ids": ["FS-09", "FS-10", "FS-11"]
+}
+
+### 动作发现：列出全部闭场相关动作
+GET {{base}}/v1/actions

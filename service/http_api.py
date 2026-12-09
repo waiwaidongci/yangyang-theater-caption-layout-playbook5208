@@ -5,6 +5,7 @@ import logging
 from urllib.parse import parse_qs, unquote, urlsplit
 
 from .codec import MAX_BODY, decode, encode
+from .domain import closing
 from .errors import ServiceError
 
 LOGGER = logging.getLogger(__name__)
@@ -84,7 +85,48 @@ class Handler(BaseHTTPRequestHandler):
             except ValueError as exc:
                 raise ServiceError(400, "invalid_limit", "Use one limit between 1 and 100") from exc
             return 200, {"events": app.recent_actions(limit)}
+        if target.path.startswith("/v1/closings/") or target.path == "/v1/closings" \
+                or target.path.startswith("/v1/closing/") or target.path == "/v1/closing":
+            return self.closing_get(target)
         raise ServiceError(404, "not_found", "Unknown endpoint")
+
+    def closing_get(self, target):
+        """Read a closing summary, night-shift checklist or dispatch history by 闭场号."""
+        app = self.server.app
+        parts = [unquote(part) for part in target.path.split("/") if part]
+        if len(parts) not in (2, 3, 4) or parts[0] != "v1" or parts[1] not in {"closings", "closing"} \
+                or len(parts) < 3 or not parts[2]:
+            raise ServiceError(404, "not_found", "Unknown endpoint")
+        closing_id_value = parts[2]
+        resource = parts[3] if len(parts) == 4 else "summary"
+        query = parse_qs(target.query, max_num_fields=6, keep_blank_values=True)
+        try:
+            with app.storage.connection() as db:
+                if resource == "summary":
+                    data = {"closing_id": closing_id_value}
+                    if query:
+                        if set(query) - {"version"} or len(query.get("version", [])) != 1:
+                            raise ValueError("Only one version query parameter is allowed")
+                        data["version"] = int(query["version"][0])
+                    return 200, closing.get_summary(db, data)
+                if resource == "night-shift":
+                    if query:
+                        raise ValueError("Night-shift listing takes no query parameters")
+                    return 200, closing.list_night_shift(db, {"closing_id": closing_id_value})
+                if resource == "dispatches":
+                    data = {"closing_id": closing_id_value}
+                    if query:
+                        if set(query) - {"ticket_id", "status"}:
+                            raise ValueError("Only ticket_id and status filters are allowed")
+                        for key in ("ticket_id", "status"):
+                            if key in query:
+                                if len(query[key]) != 1:
+                                    raise ValueError(f"Provide one {key}")
+                                data[key] = query[key][0]
+                    return 200, closing.list_dispatches(db, data)
+        except ValueError as exc:
+            raise ServiceError(400, "invalid_closing_request", str(exc)) from exc
+        raise ServiceError(404, "not_found", "Unknown closing resource")
 
     def post_route(self):
         target = urlsplit(self.path)

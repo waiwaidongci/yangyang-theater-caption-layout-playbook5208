@@ -45,12 +45,13 @@ service/             业务服务包
     audiences.py       Maintain current audience profiles with sponsor and channel constraints.
     decisions.py       Use structured domain evidence and preserve exact quoted provenance.
     desk.py            Capture follow-up questions and enforce reviewed handoff state transitions.
+    closing.py         Post-close ticket handover summary, redacted night-shift list and dispatch.
     index.py           Retrieve snapshot-local evidence and produce extractive, reader-bound proofs.
     releases.py        Stage immutable source snapshots and cut over atomically to a reviewed edition.
     workflow.py        Wire each guide's actions through the same transactional operator interface.
 tests/               领域规则、持久化、HTTP 与 CLI 的回归测试
-fixtures/            演示步骤及可复用业务示例输入
-docs/                API、运维与业务操作步骤
+fixtures/            演示步骤及可复用业务示例输入（含 closing.json 闭场交接标准场景）
+docs/                API、运维与业务操作步骤（含 CLOSING.md 闭场汇总）
 examples/            可执行的 HTTP 请求样例
 Dockerfile           Python 3.11.2 slim 镜像构建
 compose.yaml         本机 API 服务、健康检查和 SQLite 命名卷
@@ -62,5 +63,6 @@ Makefile             test、demo 和 run 快捷命令
 ## 操作资料
 
 - [HTTP 接口](docs/API.md)与[HTTP 示例请求](examples/actions.http)
+- [闭场移交汇总说明](docs/CLOSING.md)（引座台 → 夜班，48/12/36 标准场景）
 - [端到端演示](docs/SCENARIO.md)
 - [备份与恢复](docs/OPERATIONS.md)

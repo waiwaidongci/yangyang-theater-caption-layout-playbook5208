@@ -1,0 +1,439 @@
+{
+  "closing_id": "BC-20261209-EVE",
+  "venue": "晨岸小剧场",
+  "closed_at": 202612092200,
+  "source": "usher-desk-handover-export",
+  "tickets": [
+    {
+      "ticket_id": "WT-001",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-001：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-002",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-002：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-003",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-003：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-004",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-004：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-005",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-005：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-006",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-006：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-007",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-007：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-008",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-008：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-009",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-009：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-010",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-010：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-011",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-011：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-012",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-012：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-013",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-013：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-014",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-014：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-015",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-015：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-016",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-016：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-017",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-017：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-018",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-018：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-019",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-019：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-020",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-020：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-021",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-021：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-022",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-022：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-023",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-023：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-024",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-024：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-025",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-025：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-026",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-026：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-027",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-027：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-028",
+      "kind": "problem",
+      "status": "completed",
+      "readable": true,
+      "review_closed": true,
+      "content": "引座台问题单 WT-028：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-029",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-029：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-030",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-030：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-031",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-031：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-032",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-032：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-033",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-033：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-034",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-034：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-035",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-035：晨岸小剧场后排字幕屏字幕回执与现场操作不一致，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "WT-036",
+      "kind": "problem",
+      "status": "pending",
+      "readable": true,
+      "review_closed": false,
+      "content": "引座台问题单 WT-036：晨岸小剧场后排字幕屏语言切换后显示异常，观众已登记，闭场移交夜班核查。"
+    },
+    {
+      "ticket_id": "FS-01",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-01",
+        "issued_at": 202612091800,
+        "expires_at": 202612092000
+      }
+    },
+    {
+      "ticket_id": "FS-02",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-02",
+        "issued_at": 202612091800,
+        "expires_at": 202612092000
+      }
+    },
+    {
+      "ticket_id": "FS-03",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-03",
+        "issued_at": 202612091800,
+        "expires_at": 202612092000
+      }
+    },
+    {
+      "ticket_id": "FS-04",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-04",
+        "issued_at": 202612091800,
+        "expires_at": 202612092000
+      }
+    },
+    {
+      "ticket_id": "FS-05",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-05",
+        "issued_at": 202612091800,
+        "expires_at": 202612092000
+      }
+    },
+    {
+      "ticket_id": "FS-06",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-06",
+        "issued_at": 202612091830,
+        "expires_at": 202612101200
+      }
+    },
+    {
+      "ticket_id": "FS-07",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-07",
+        "issued_at": 202612091830,
+        "expires_at": 202612101200
+      }
+    },
+    {
+      "ticket_id": "FS-08",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "completed",
+      "review_closed": true,
+      "receipt": {
+        "id": "RC-FS-08",
+        "issued_at": 202612091830,
+        "expires_at": 202612101200
+      }
+    },
+    {
+      "ticket_id": "FS-09",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "pending",
+      "review_closed": false
+    },
+    {
+      "ticket_id": "FS-10",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "pending",
+      "review_closed": false
+    },
+    {
+      "ticket_id": "FS-11",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "pending",
+      "review_closed": false
+    },
+    {
+      "ticket_id": "FS-12",
+      "kind": "forfeiture",
+      "readable": false,
+      "status": "pending",
+      "review_closed": false,
+      "receipt": {
+        "id": "RC-FS-12",
+        "issued_at": 202612091700,
+        "expires_at": 202612091900
+      }
+    }
+  ],
+  "dispatches": [
+    {
+      "dispatch_id": "DP-CANON-01",
+      "ticket_id": "FS-01",
+      "crew": "夜班一组",
+      "status": "assigned"
+    },
+    {
+      "dispatch_id": "DP-CANON-02",
+      "ticket_id": "FS-02",
+      "crew": "夜班二组",
+      "status": "assigned"
+    }
+  ]
+}
