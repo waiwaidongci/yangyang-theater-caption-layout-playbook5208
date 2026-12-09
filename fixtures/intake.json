@@ -1,0 +1,207 @@
+{
+  "first": {
+    "state": "self_service_path",
+    "issuable": true,
+    "locale": "zh-cn",
+    "track": "evening-guide",
+    "fallback": false,
+    "instructions": [
+      {
+        "step": "open",
+        "instruction": "按遥控器的字幕键。"
+      },
+      {
+        "step": "select",
+        "instruction": "用方向键选语言。"
+      },
+      {
+        "step": "confirm",
+        "instruction": "按中间确认键保存。"
+      }
+    ]
+  },
+  "second": {
+    "state": "layout_steps_conflict",
+    "issuable": false,
+    "locale": "zh-cn",
+    "conflicts": [
+      "confirm"
+    ]
+  },
+  "initial": {
+    "shelf": "reading-room",
+    "edition": "morning-edition",
+    "expected_generation": 0,
+    "rows": [
+      {
+        "operation": "upsert",
+        "scope": "published",
+        "starts": 10,
+        "until": 100,
+        "document": "bulletin-1",
+        "record": {
+          "heading": "入口说明",
+          "quotation": "按遥控器的字幕键。",
+          "venue": "dawn-studio",
+          "screen": "seat-lcd7",
+          "control": "remote",
+          "stage": "changing-language",
+          "locale": "zh-cn",
+          "phase": [
+            20,
+            45
+          ],
+          "step": "open",
+          "instruction": "按遥控器的字幕键。",
+          "track": "evening-guide"
+        }
+      },
+      {
+        "operation": "upsert",
+        "scope": "published",
+        "starts": 10,
+        "until": 100,
+        "document": "bulletin-2",
+        "record": {
+          "heading": "语言选择说明",
+          "quotation": "用方向键选语言。",
+          "venue": "dawn-studio",
+          "screen": "seat-lcd7",
+          "control": "remote",
+          "stage": "changing-language",
+          "locale": "zh-cn",
+          "phase": [
+            20,
+            45
+          ],
+          "step": "select",
+          "instruction": "用方向键选语言。",
+          "track": "evening-guide"
+        }
+      },
+      {
+        "operation": "upsert",
+        "scope": "published",
+        "starts": 10,
+        "until": 100,
+        "document": "bulletin-3",
+        "record": {
+          "heading": "确认方式说明",
+          "quotation": "按中间确认键保存。",
+          "venue": "dawn-studio",
+          "screen": "seat-lcd7",
+          "control": "remote",
+          "stage": "changing-language",
+          "locale": "zh-cn",
+          "phase": [
+            20,
+            45
+          ],
+          "step": "confirm",
+          "instruction": "按中间确认键保存。",
+          "track": "evening-guide"
+        }
+      },
+      {
+        "operation": "upsert",
+        "scope": "published",
+        "starts": 10,
+        "until": 100,
+        "document": "damaged-import",
+        "record": {
+          "heading": "入口说明",
+          "quotation": "按遥控器的字幕键。",
+          "venue": "dawn-studio",
+          "screen": "seat-lcd7",
+          "control": "remote",
+          "stage": "changing-language",
+          "locale": "zh-cn",
+          "phase": [
+            20,
+            45
+          ],
+          "step": "volume",
+          "instruction": "按遥控器的字幕键。",
+          "track": "evening-guide"
+        }
+      }
+    ]
+  },
+  "revised": {
+    "shelf": "reading-room",
+    "edition": "afternoon-edition",
+    "expected_generation": 1,
+    "rows": [
+      {
+        "operation": "upsert",
+        "scope": "published",
+        "starts": 10,
+        "until": 100,
+        "document": "correction-slip",
+        "record": {
+          "heading": "确认方式说明",
+          "quotation": "内部更正页把旧遥控器确认步骤改为屏幕侧键。",
+          "venue": "dawn-studio",
+          "screen": "seat-lcd7",
+          "control": "remote",
+          "stage": "changing-language",
+          "locale": "zh-cn",
+          "phase": [
+            20,
+            45
+          ],
+          "step": "confirm",
+          "instruction": "使用屏幕侧键确认语言。",
+          "track": "evening-guide"
+        }
+      }
+    ]
+  },
+  "grant": {
+    "shelf": "reading-room",
+    "actor": "lead-reader",
+    "expected_epoch": 0,
+    "expires": 80,
+    "role": "editor",
+    "channels": [
+      "audience-help"
+    ],
+    "scopes": [
+      "published"
+    ],
+    "sponsor": "none"
+  },
+  "request": {
+    "shelf": "reading-room",
+    "actor": "lead-reader",
+    "channel": "audience-help",
+    "query": {
+      "words": "字幕 语言 遥控器",
+      "venue": "dawn-studio",
+      "screen": "seat-lcd7",
+      "control": "remote",
+      "stage": "changing-language",
+      "locale": "zh-cn",
+      "languages": [
+        "en"
+      ],
+      "firmware": 26
+    }
+  },
+  "file": {
+    "file": "counter-question-12",
+    "actor": "lead-reader"
+  },
+  "handoff": {
+    "file": "counter-question-12",
+    "actor": "lead-reader",
+    "copy": "receipt-12"
+  },
+  "changes": {
+    "firmware": 46
+  },
+  "stage": "stage-caption-guide-layouts",
+  "publish": "publish-caption-guide-layouts",
+  "search": "find-caption-control-playbook",
+  "open": "open-caption-layout-file"
+}

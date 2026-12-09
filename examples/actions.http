@@ -1,0 +1,287 @@
+@base = http://127.0.0.1:19819
+
+GET {{base}}/health
+
+###
+
+GET {{base}}/v1/actions
+
+###
+
+# 1. Expected HTTP 200
+POST {{base}}/v1/actions/open-evidence-shelf
+Content-Type: application/json
+
+{
+  "shelf": "reading-room",
+  "clock": 10
+}
+
+###
+
+# 2. Expected HTTP 200
+POST {{base}}/v1/actions/register-audience
+Content-Type: application/json
+
+{
+  "shelf": "reading-room",
+  "actor": "lead-reader",
+  "expected_epoch": 0,
+  "expires": 80,
+  "role": "editor",
+  "channels": [
+    "audience-help"
+  ],
+  "scopes": [
+    "published"
+  ],
+  "sponsor": "none"
+}
+
+###
+
+# 3. Expected HTTP 200
+POST {{base}}/v1/actions/stage-caption-guide-layouts
+Content-Type: application/json
+
+{
+  "shelf": "reading-room",
+  "edition": "morning-edition",
+  "expected_generation": 0,
+  "rows": [
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "bulletin-1",
+      "record": {
+        "heading": "入口说明",
+        "quotation": "按遥控器的字幕键。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "open",
+        "instruction": "按遥控器的字幕键。",
+        "track": "evening-guide"
+      }
+    },
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "bulletin-2",
+      "record": {
+        "heading": "语言选择说明",
+        "quotation": "用方向键选语言。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "select",
+        "instruction": "用方向键选语言。",
+        "track": "evening-guide"
+      }
+    },
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "bulletin-3",
+      "record": {
+        "heading": "确认方式说明",
+        "quotation": "按中间确认键保存。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "confirm",
+        "instruction": "按中间确认键保存。",
+        "track": "evening-guide"
+      }
+    },
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "damaged-import",
+      "record": {
+        "heading": "入口说明",
+        "quotation": "按遥控器的字幕键。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "volume",
+        "instruction": "按遥控器的字幕键。",
+        "track": "evening-guide"
+      }
+    }
+  ]
+}
+
+###
+
+# 4. Expected HTTP 200
+POST {{base}}/v1/actions/stage-caption-guide-layouts
+Content-Type: application/json
+
+{
+  "shelf": "reading-room",
+  "edition": "morning-edition",
+  "expected_generation": 0,
+  "rows": [
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "bulletin-1",
+      "record": {
+        "heading": "入口说明",
+        "quotation": "按遥控器的字幕键。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "open",
+        "instruction": "按遥控器的字幕键。",
+        "track": "evening-guide"
+      }
+    },
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "bulletin-2",
+      "record": {
+        "heading": "语言选择说明",
+        "quotation": "用方向键选语言。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "select",
+        "instruction": "用方向键选语言。",
+        "track": "evening-guide"
+      }
+    },
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "bulletin-3",
+      "record": {
+        "heading": "确认方式说明",
+        "quotation": "按中间确认键保存。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "confirm",
+        "instruction": "按中间确认键保存。",
+        "track": "evening-guide"
+      }
+    },
+    {
+      "operation": "upsert",
+      "scope": "published",
+      "starts": 10,
+      "until": 100,
+      "document": "damaged-import",
+      "record": {
+        "heading": "入口说明",
+        "quotation": "按遥控器的字幕键。",
+        "venue": "dawn-studio",
+        "screen": "seat-lcd7",
+        "control": "remote",
+        "stage": "changing-language",
+        "locale": "zh-cn",
+        "phase": [
+          20,
+          45
+        ],
+        "step": "volume",
+        "instruction": "按遥控器的字幕键。",
+        "track": "evening-guide"
+      }
+    }
+  ]
+}
+
+###
+
+# 5. Expected HTTP 200
+POST {{base}}/v1/actions/publish-caption-guide-layouts
+Content-Type: application/json
+
+{
+  "shelf": "reading-room",
+  "edition": "morning-edition",
+  "expected_generation": 0
+}
+
+###
+
+# 6. Expected HTTP 200
+POST {{base}}/v1/actions/find-caption-control-playbook
+Content-Type: application/json
+
+{
+  "shelf": "reading-room",
+  "actor": "lead-reader",
+  "channel": "audience-help",
+  "query": {
+    "words": "字幕 语言 遥控器",
+    "venue": "dawn-studio",
+    "screen": "seat-lcd7",
+    "control": "remote",
+    "stage": "changing-language",
+    "locale": "zh-cn",
+    "languages": [
+      "en"
+    ],
+    "firmware": 26
+  }
+}
